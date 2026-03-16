@@ -224,10 +224,10 @@ static std::shared_ptr<binding_t>  parse_binding_from_json(const Json::Value&  v
 	b->symbol = value["symbol"].asString();
 	b->input_code = value["input_code"].asInt();
 
-	Json::Value input_type = value["input_type"].asString();
-	if (input_type == "keyboard") {
+	std::string input_type_str = value["input_type"].asString();
+	if (input_type_str == "keyboard") {
 		b->input_type = InputType::KEYBOARD;
-	} else if (input_type == "mouse") {
+	} else if (input_type_str == "mouse") {
 		b->input_type = InputType::MOUSE;
 	} else {
 		b->input_type = InputType::UNKNOWN;
