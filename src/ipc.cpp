@@ -294,7 +294,7 @@ static std::shared_ptr<bar_config_t>  parse_bar_config_from_json(const Json::Val
 	}
 
 	Json::Value  colors = value["colors"];
-	IPC_JSON_ASSERT_TYPE_OBJECT(value, "colors")
+	IPC_JSON_ASSERT_TYPE_OBJECT(colors, "colors")
 	auto  colors_list = colors.getMemberNames();
 	for (auto&  m : colors_list) {
 		bc->colors[m] = std::stoul(colors[m].asString().substr(1), nullptr, 16);
