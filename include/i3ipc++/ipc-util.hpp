@@ -129,7 +129,7 @@ int32_t  i3_connect(const std::string&  socket_path);
  * @brief Close the connection
  * @param  sockfd socket
  */
-void  i3_disconnect(const int32_t  sockfd);
+void  i3_disconnect(const int32_t  sockfd) noexcept;
 
 /**
  * @brief Send message to the socket

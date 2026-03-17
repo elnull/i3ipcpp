@@ -68,7 +68,7 @@ int32_t  i3_connect(const std::string&  socket_path) {
 }
 
 
-void  i3_disconnect(const int32_t  sockfd) {
+void  i3_disconnect(const int32_t  sockfd) noexcept {
 	close(sockfd);
 }
 

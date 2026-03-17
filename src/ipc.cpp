@@ -653,12 +653,12 @@ bool  connection::send_command(const std::string&  command) const {
 #undef i3IPC_TYPE_STR
 }
 
-int32_t  connection::get_main_socket_fd() { return m_main_socket; }
+int32_t  connection::get_main_socket_fd() noexcept { return m_main_socket; }
 
-int32_t  connection::get_event_socket_fd() { return m_event_socket; }
+int32_t  connection::get_event_socket_fd() noexcept { return m_event_socket; }
 
 
-const version_t&  get_version() {
+const version_t&  get_version() noexcept {
 #define I3IPC_VERSION_MAJOR  0
 #define I3IPC_VERSION_MINOR  5
 #define I3IPC_VERSION_PATCH  0

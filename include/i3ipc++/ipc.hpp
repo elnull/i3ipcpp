@@ -351,13 +351,13 @@ public:
 	 * Get the fd of the main socket
 	 * @return the file descriptor of the main socket.
 	 */
-	int32_t get_main_socket_fd();
+	int32_t get_main_socket_fd() noexcept;
 
 	/**
 	 * Get the fd of the event socket
 	 * @return the file descriptor of the event socket.
 	 */
-	int32_t get_event_socket_fd();
+	int32_t get_event_socket_fd() noexcept;
 
 	/**
 	 * Connect the event socket to IPC
@@ -398,7 +398,7 @@ private:
  * Get version of i3ipc++
  * @return the version of i3ipc++
  */
-const version_t&  get_version();
+const version_t&  get_version() noexcept;
 
 }
 
